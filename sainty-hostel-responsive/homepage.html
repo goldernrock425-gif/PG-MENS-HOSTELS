@@ -554,6 +554,31 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     if (menuBtn && mobileMenu) {
       menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
     }
+    const firebaseConfig = {
+
+    apiKey: "AIzaSyAf8kBEn0I2r6pFbLdli1BGRbwz3IDeKxY",
+
+    authDomain: "sainty-men-s-hostel.firebaseapp.com",
+
+    projectId: "sainty-men-s-hostel",
+
+    storageBucket: "sainty-men-s-hostel.firebasestorage.app",
+
+    messagingSenderId: "346458392787",
+
+    appId: "1:346458392787:web:08761eac3534d233846c26",
+
+    measurementId: "G-0W5NRFLWSH"
+
+  };
+
+
+  // Initialize Firebase
+
+  const app = initializeApp(firebaseConfig);
+
+  const analytics = getAnalytics(app);
+
   </script>
 
 
