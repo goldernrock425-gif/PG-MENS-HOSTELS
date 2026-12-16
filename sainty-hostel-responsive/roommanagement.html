@@ -1,0 +1,259 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Room Management — Sainty Men&#39;s Hostel</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#172C40',
+        'warm-gold': '#B78A50',
+        'on-warm-gold': '#172C40',
+        'warm-white': '#F4F1E9',
+        'on-warm-white': '#172C40',
+        'neutral-grey': '#687482',
+        'primary': '#172C40',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#243F59',
+        'on-primary-container': '#FFFFFF',
+        'secondary': '#7D5722',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#F7EFE3',
+        'on-secondary-container': '#462A00',
+        'surface': '#F4F1E9',
+        'on-surface': '#172C40',
+        'surface-card': '#FFFFFF',
+        'on-surface-card': '#172C40',
+        'surface-subtle': '#EBE7DD',
+        'on-surface-subtle': '#172C40',
+        'surface-variant': '#E3DFD4',
+        'on-surface-variant': '#43474C',
+        'outline': '#D8D3C7',
+        'outline-strong': '#687482',
+        'whatsapp': '#15803D',
+        'on-whatsapp': '#FFFFFF',
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#92400E',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'xl': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"DM Sans"', 'sans-serif'],
+        'headline': ['"DM Sans"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+<link rel="stylesheet" href="assets/responsive.css"></head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <aside class="hidden lg:flex w-64 bg-primary text-on-primary flex-col justify-between min-h-[1024px] shrink-0 border-r border-warm-gold/20" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <div>
+      <div class="h-20 px-6 flex items-center gap-3 border-b border-on-primary/15">
+        <div class="w-9 h-9 rounded bg-primary-container flex items-center justify-center border border-warm-gold">
+          <span class="font-headline text-title-md text-on-primary">S</span>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-md uppercase tracking-tight">Sainty Admin</span>
+          <span class="font-label text-label-sm text-on-primary/70">Chennai · 12 Rooms</span>
+        </div>
+      </div>
+      <nav aria-label="Admin" class="p-4 flex flex-col gap-1.5">
+        <a href="adminoverview.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-on-primary/80 hover:bg-primary-container hover:text-on-primary font-label text-label-lg">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">dashboard</span>
+          <span>Overview</span>
+        </a>
+        <a href="roommanagement.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded bg-primary-container text-on-primary border-l-2 border-warm-gold font-label text-label-lg">
+          <span class="material-symbols-outlined text-title-lg text-warm-gold" aria-hidden="true">bedroom_parent</span>
+          <span>Room Management</span>
+        </a>
+        <a href="editroom.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-on-primary/80 hover:bg-primary-container hover:text-on-primary font-label text-label-lg">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">add_box</span>
+          <span>Add / Edit Room</span>
+        </a>
+        <a href="gallerymanagement.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-on-primary/80 hover:bg-primary-container hover:text-on-primary font-label text-label-lg">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">photo_library</span>
+          <span>Gallery Management</span>
+        </a>
+        <a href="enquirymanagement.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-on-primary/80 hover:bg-primary-container hover:text-on-primary font-label text-label-lg">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">inbox</span>
+          <span>Enquiry Management</span>
+        </a>
+        <a href="businesssettings.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-on-primary/80 hover:bg-primary-container hover:text-on-primary font-label text-label-lg">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">settings</span>
+          <span>Business Settings</span>
+        </a>
+      </nav>
+    </div>
+    <div class="p-4 border-t border-on-primary/15 flex flex-col gap-2">
+      <a href="homepage.html" class="flex items-center gap-2 px-3.5 py-2 rounded text-on-primary/80 hover:text-on-primary font-label text-label-md">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+        <span>View Live Website</span>
+      </a>
+    </div>
+  </aside>
+
+  <div class="flex-1 flex flex-col min-w-0">
+    <header class="bg-surface-card border-b border-outline h-20 px-6 lg:px-8 flex items-center justify-between gap-4">
+      <div>
+        <h1 class="font-headline text-headline-md text-on-surface">Room Management (12 Rooms)</h1>
+        <p class="font-body text-body-sm text-on-surface-variant">Update monthly prices, occupancy capacity, availability status, and room photos</p>
+      </div>
+      <a href="editroom.html" class="inline-flex items-center gap-2 px-4 py-2.5 rounded bg-primary text-on-primary hover:bg-primary-container font-label text-label-lg">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+        <span>Add New Room</span>
+      </a>
+    </header>
+
+    <main class="p-6 lg:p-8 flex flex-col gap-6">
+      <div class="bg-surface-card border border-outline rounded-lg overflow-hidden shadow-sm">
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-surface-subtle border-b border-outline">
+              <tr>
+                <th scope="col" class="px-5 py-3.5 font-label text-label-md uppercase text-on-surface-variant">Room</th>
+                <th scope="col" class="px-5 py-3.5 font-label text-label-md uppercase text-on-surface-variant">Category</th>
+                <th scope="col" class="px-5 py-3.5 font-label text-label-md uppercase text-on-surface-variant">Occupancy</th>
+                <th scope="col" class="px-5 py-3.5 font-label text-label-md uppercase text-on-surface-variant">Monthly Price</th>
+                <th scope="col" class="px-5 py-3.5 font-label text-label-md uppercase text-on-surface-variant">Availability</th>
+                <th scope="col" class="px-5 py-3.5 font-label text-label-md uppercase text-on-surface-variant">Actions</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-outline">
+              <tr>
+                <td class="px-5 py-4 font-title text-title-md">Room 101</td>
+                <td class="px-5 py-4 font-body text-body-md text-on-surface-variant">Twin Sharing</td>
+                <td class="px-5 py-4 font-body text-body-md text-on-surface-variant">[2 Beds]</td>
+                <td class="px-5 py-4 font-body text-body-md tabular-nums">[₹X,XXX]</td>
+                <td class="px-5 py-4">
+                  <select aria-label="Room 101 availability" class="rounded border border-outline-strong bg-surface-card px-2.5 py-1 text-body-sm">
+                    <option>Pending Confirmation</option>
+                    <option>Available</option>
+                    <option>Occupied</option>
+                  </select>
+                </td>
+                <td class="px-5 py-4 flex items-center gap-3">
+                  <a href="editroom.html" class="font-label text-label-md text-primary hover:underline">Edit</a>
+                  <button type="button" class="font-label text-label-md text-error hover:underline">Delete</button>
+                </td>
+              </tr>
+              <tr>
+                <td class="px-5 py-4 font-title text-title-md">Room 102</td>
+                <td class="px-5 py-4 font-body text-body-md text-on-surface-variant">Triple Sharing</td>
+                <td class="px-5 py-4 font-body text-body-md text-on-surface-variant">[3 Beds]</td>
+                <td class="px-5 py-4 font-body text-body-md tabular-nums">[₹X,XXX]</td>
+                <td class="px-5 py-4">
+                  <select aria-label="Room 102 availability" class="rounded border border-outline-strong bg-surface-card px-2.5 py-1 text-body-sm">
+                    <option>Pending Confirmation</option>
+                    <option>Available</option>
+                    <option>Occupied</option>
+                  </select>
+                </td>
+                <td class="px-5 py-4 flex items-center gap-3">
+                  <a href="editroom.html" class="font-label text-label-md text-primary hover:underline">Edit</a>
+                  <button type="button" class="font-label text-label-md text-error hover:underline">Delete</button>
+                </td>
+              </tr>
+              <tr>
+                <td class="px-5 py-4 font-title text-title-md">Room 103</td>
+                <td class="px-5 py-4 font-body text-body-md text-on-surface-variant">Single / Private</td>
+                <td class="px-5 py-4 font-body text-body-md text-on-surface-variant">[1 Bed]</td>
+                <td class="px-5 py-4 font-body text-body-md tabular-nums">[₹X,XXX]</td>
+                <td class="px-5 py-4">
+                  <select aria-label="Room 103 availability" class="rounded border border-outline-strong bg-surface-card px-2.5 py-1 text-body-sm">
+                    <option>Pending Confirmation</option>
+                    <option>Available</option>
+                    <option>Occupied</option>
+                  </select>
+                </td>
+                <td class="px-5 py-4 flex items-center gap-3">
+                  <a href="editroom.html" class="font-label text-label-md text-primary hover:underline">Edit</a>
+                  <button type="button" class="font-label text-label-md text-error hover:underline">Delete</button>
+                </td>
+              </tr>
+              <tr>
+                <td class="px-5 py-4 font-title text-title-md">Room 104 – 206</td>
+                <td class="px-5 py-4 font-body text-body-md text-on-surface-variant">Remaining 9 Rooms</td>
+                <td class="px-5 py-4 font-body text-body-md text-on-surface-variant">[Configure per room]</td>
+                <td class="px-5 py-4 font-body text-body-md tabular-nums">[₹X,XXX]</td>
+                <td class="px-5 py-4"><span class="px-2.5 py-0.5 rounded bg-warning-container text-on-warning-container font-label text-label-md">Pending Setup</span></td>
+                <td class="px-5 py-4"><a href="editroom.html" class="font-label text-label-md text-primary hover:underline">Configure</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+  </div>
+
+
+<script src="assets/app.js"></script></body></html>

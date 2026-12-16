@@ -1,0 +1,334 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rooms Listing (12 Rooms) — Sainty Men&#39;s Hostel</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#172C40',
+        'warm-gold': '#B78A50',
+        'on-warm-gold': '#172C40',
+        'warm-white': '#F4F1E9',
+        'on-warm-white': '#172C40',
+        'neutral-grey': '#687482',
+        'primary': '#172C40',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#243F59',
+        'on-primary-container': '#FFFFFF',
+        'secondary': '#7D5722',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#F7EFE3',
+        'on-secondary-container': '#462A00',
+        'surface': '#F4F1E9',
+        'on-surface': '#172C40',
+        'surface-card': '#FFFFFF',
+        'on-surface-card': '#172C40',
+        'surface-subtle': '#EBE7DD',
+        'on-surface-subtle': '#172C40',
+        'surface-variant': '#E3DFD4',
+        'on-surface-variant': '#43474C',
+        'outline': '#D8D3C7',
+        'outline-strong': '#687482',
+        'whatsapp': '#15803D',
+        'on-whatsapp': '#FFFFFF',
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#92400E',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'xl': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"DM Sans"', 'sans-serif'],
+        'headline': ['"DM Sans"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+<link rel="stylesheet" href="assets/responsive.css"></head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex flex-col pb-24" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Header Navigation -->
+  <header class="bg-surface-card border-b border-outline sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between gap-6">
+      <a href="homepage.html" class="flex items-center gap-3 shrink-0">
+        <div class="w-10 h-10 rounded bg-primary flex items-center justify-center border border-warm-gold">
+          <span class="font-headline text-title-lg text-warm-gold">S</span>
+        </div>
+        <div class="flex flex-col">
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-on-surface tracking-tight uppercase">Sainty Men&#39;s Hostel</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Chennai · Boys&#39; PG &amp; Men&#39;s Stay</span>
+        </div>
+      </a>
+      <nav aria-label="Primary" class="hidden lg:flex items-center gap-7">
+        <a href="homepage.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Home</a>
+        <a href="about.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">About</a>
+        <a href="roomslisting.html" class="font-label text-label-lg text-primary border-b-2 border-warm-gold pb-1">Rooms</a>
+        <a href="facilities.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Facilities</a>
+        <a href="gallery.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Gallery</a>
+        <a href="contact.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Contact</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="https://wa.me/910000000000" class="hidden sm:inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-whatsapp text-on-whatsapp hover:opacity-95 transition-opacity duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Enquire on WhatsApp</span>
+        </a>
+        <button id="mobile-menu-btn" type="button" aria-label="Open menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-outline bg-surface-card text-on-surface">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden lg:hidden bg-surface-card border-t border-outline px-6 py-4">
+      <div class="flex flex-col gap-3">
+        <a href="homepage.html" class="font-label text-label-lg text-on-surface-variant py-1">Home</a>
+        <a href="about.html" class="font-label text-label-lg text-on-surface-variant py-1">About</a>
+        <a href="roomslisting.html" class="font-label text-label-lg text-primary py-1">Rooms</a>
+        <a href="facilities.html" class="font-label text-label-lg text-on-surface-variant py-1">Facilities</a>
+        <a href="gallery.html" class="font-label text-label-lg text-on-surface-variant py-1">Gallery</a>
+        <a href="contact.html" class="font-label text-label-lg text-on-surface-variant py-1">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Page Header -->
+    <section class="bg-surface-card border-b border-outline py-12">
+      <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div>
+          <p data-design-text-token="label-md" class="font-label text-label-md text-secondary uppercase tracking-wider">Accommodation Directory</p>
+          <h1 data-design-text-token="display-md" class="font-headline text-display-md-mobile lg:text-display-md text-on-surface mt-1">All 12 Hostel Rooms</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant mt-2 max-w-prose">
+            Each room has its own occupancy capacity, monthly rental price, and availability status. Unverified figures are shown as editable placeholders.
+          </p>
+        </div>
+        <div class="px-4 py-2.5 rounded bg-surface border border-outline shrink-0">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface tabular-nums">Showing <span id="visible-count">12</span> of 12 Rooms</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filters Bar -->
+    <section class="bg-surface border-b border-outline py-6">
+      <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-4 gap-4 items-end">
+        <label class="flex flex-col gap-1.5">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Room Type</span>
+          <select id="filter-type" class="w-full rounded border border-outline-strong bg-surface-card px-3.5 py-2.5 text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+            <option value="all">All Room Types</option>
+            <option value="Twin Sharing">Twin Sharing</option>
+            <option value="Triple Sharing">Triple Sharing</option>
+            <option value="Four Sharing">Four Sharing</option>
+            <option value="Single">Single / Private</option>
+          </select>
+        </label>
+        <label class="flex flex-col gap-1.5">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Monthly Price Tier</span>
+          <select id="filter-price" class="w-full rounded border border-outline-strong bg-surface-card px-3.5 py-2.5 text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+            <option value="all">All Price Tiers (Placeholder)</option>
+            <option value="standard">Standard Tier [Configure]</option>
+            <option value="executive">Executive Tier [Configure]</option>
+          </select>
+        </label>
+        <label class="flex flex-col gap-1.5">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Availability</span>
+          <select id="filter-status" class="w-full rounded border border-outline-strong bg-surface-card px-3.5 py-2.5 text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+            <option value="all">All Statuses</option>
+            <option value="Available">Available [Placeholder]</option>
+            <option value="Pending">Pending Confirmation</option>
+            <option value="Occupied">Occupied [Placeholder]</option>
+          </select>
+        </label>
+        <button id="reset-filters" type="button" class="px-5 py-2.5 rounded border border-primary bg-surface-card text-primary hover:bg-surface-subtle transition-colors duration-state-change font-label text-label-lg">
+          Reset Filters
+        </button>
+      </div>
+    </section>
+
+    <!-- 12 Rooms Grid -->
+    <section class="py-12">
+      <div id="rooms-grid" class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+        <!-- Rendered cleanly via script for all 12 rooms -->
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-primary text-on-primary border-t border-warm-gold/30">
+    <div class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
+      <div class="md:col-span-2 flex flex-col gap-3">
+        <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-primary uppercase">Sainty Men&#39;s Hostel</span>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-primary/80 max-w-md">
+          Boys&#39; PG &amp; Men&#39;s Hostel accommodation in Chennai, Tamil Nadu. 12-room shared accommodation for students and working professionals.
+        </p>
+      </div>
+      <div class="flex flex-col gap-2">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-warm-gold uppercase tracking-wider mb-1">Navigation</span>
+        <a href="homepage.html" class="font-body text-body-sm text-on-primary/85 hover:text-on-primary">Home</a>
+        <a href="about.html" class="font-body text-body-sm text-on-primary/85 hover:text-on-primary">About</a>
+        <a href="roomslisting.html" class="font-body text-body-sm text-on-primary/85 hover:text-on-primary">Rooms</a>
+        <a href="facilities.html" class="font-body text-body-sm text-on-primary/85 hover:text-on-primary">Facilities</a>
+        <a href="gallery.html" class="font-body text-body-sm text-on-primary/85 hover:text-on-primary">Gallery</a>
+        <a href="contact.html" class="font-body text-body-sm text-on-primary/85 hover:text-on-primary">Contact</a>
+      </div>
+      <div class="flex flex-col gap-2">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-warm-gold uppercase tracking-wider mb-1">Contact &amp; Admin</span>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-primary/85">[Verified Chennai Address]</p>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-primary/85">Phone: [+91 XXXXX XXXXX]</p>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-primary/85">WhatsApp: [+91 XXXXX XXXXX]</p>
+        <a href="ladmin.html" class="font-label text-label-md text-warm-gold hover:underline mt-2">Admin Portal →</a>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/910000000000" aria-label="Chat on WhatsApp" class="fixed bottom-6 right-6 z-40 inline-flex items-center gap-2 px-4 py-3 rounded-full bg-whatsapp text-on-whatsapp shadow-lg hover:opacity-95 transition-opacity duration-state-change">
+    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+    <span class="font-label text-label-lg hidden sm:inline">WhatsApp Enquiry</span>
+  </a>
+
+  <script data-stitch-original-script="ace2525294ace53a===../../images/room_twin_sharing.jpg|||6e0cf614e96cc0e4===../../images/room_triple_sharing.jpg|||079d120f83badd59===../../images/room_single_studio.jpg|||ace2525294ace53a===../../images/room_twin_sharing.jpg|||6e0cf614e96cc0e4===../../images/room_triple_sharing.jpg|||6e0cf614e96cc0e4===../../images/room_triple_sharing.jpg|||ace2525294ace53a===../../images/room_twin_sharing.jpg|||6e0cf614e96cc0e4===../../images/room_triple_sharing.jpg|||079d120f83badd59===../../images/room_single_studio.jpg|||6e0cf614e96cc0e4===../../images/room_triple_sharing.jpg|||ace2525294ace53a===../../images/room_twin_sharing.jpg|||6e0cf614e96cc0e4===../../images/room_triple_sharing.jpg">
+    const rooms = [
+      { id: '101', category: 'Twin Sharing', occupancy: '[2 Beds — Configure]', price: '[₹X,XXX / mo]', tier: 'executive', status: 'Pending', img: 'assets/gallery/room-double.jpg' },
+      { id: '102', category: 'Triple Sharing', occupancy: '[3 Beds — Configure]', price: '[₹X,XXX / mo]', tier: 'standard', status: 'Pending', img: 'assets/gallery/room-triple.jpg' },
+      { id: '103', category: 'Single', occupancy: '[1 Bed — Configure]', price: '[₹X,XXX / mo]', tier: 'executive', status: 'Pending', img: 'assets/gallery/room-single.jpg' },
+      { id: '104', category: 'Twin Sharing', occupancy: '[2 Beds — Configure]', price: '[₹X,XXX / mo]', tier: 'executive', status: 'Available', img: 'assets/gallery/room-double.jpg' },
+      { id: '105', category: 'Four Sharing', occupancy: '[4 Beds — Configure]', price: '[₹X,XXX / mo]', tier: 'standard', status: 'Pending', img: 'assets/gallery/room-four.jpg' },
+      { id: '106', category: 'Triple Sharing', occupancy: '[3 Beds — Configure]', price: '[₹X,XXX / mo]', tier: 'standard', status: 'Available', img: 'assets/gallery/room-triple.jpg' },
+      { id: '201', category: 'Twin Sharing', occupancy: '[2 Beds — Configure]', price: '[₹X,XXX / mo]', tier: 'executive', status: 'Pending', img: 'assets/gallery/room-double.jpg' },
+      { id: '202', category: 'Triple Sharing', occupancy: '[3 Beds — Configure]', price: '[₹X,XXX / mo]', tier: 'standard', status: 'Occupied', img: 'assets/gallery/room-triple.jpg' },
+      { id: '203', category: 'Single', occupancy: '[1 Bed — Configure]', price: '[₹X,XXX / mo]', tier: 'executive', status: 'Pending', img: 'assets/gallery/room-single.jpg' },
+      { id: '204', category: 'Four Sharing', occupancy: '[4 Beds — Configure]', price: '[₹X,XXX / mo]', tier: 'standard', status: 'Pending', img: 'assets/gallery/room-four.jpg' },
+      { id: '205', category: 'Twin Sharing', occupancy: '[2 Beds — Configure]', price: '[₹X,XXX / mo]', tier: 'executive', status: 'Available', img: 'assets/gallery/room-double.jpg' },
+      { id: '206', category: 'Triple Sharing', occupancy: '[3 Beds — Configure]', price: '[₹X,XXX / mo]', tier: 'standard', status: 'Pending', img: 'assets/gallery/room-triple.jpg' }
+    ];
+
+    const grid = document.getElementById('rooms-grid');
+    const typeSel = document.getElementById('filter-type');
+    const priceSel = document.getElementById('filter-price');
+    const statusSel = document.getElementById('filter-status');
+    const countEl = document.getElementById('visible-count');
+
+    function statusClass(s) {
+      if (s === 'Available') return 'bg-success-container text-on-success-container';
+      if (s === 'Occupied') return 'bg-error-container text-on-error-container';
+      return 'bg-warning-container text-on-warning-container';
+    }
+
+    function renderRooms() {
+      const t = typeSel.value;
+      const p = priceSel.value;
+      const s = statusSel.value;
+      const filtered = rooms.filter(r => (t === 'all' || r.category === t) && (p === 'all' || r.tier === p) && (s === 'all' || r.status === s));
+      countEl.textContent = filtered.length;
+      grid.innerHTML = filtered.map(r => `
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-card border border-outline rounded-lg overflow-hidden shadow-sm flex flex-col justify-between h-full">
+          <div>
+            <div class="relative aspect-[4/3] bg-surface-subtle overflow-hidden">
+              <img src="${r.img}" alt="Room ${r.id} sample photograph" class="w-full h-full object-cover">
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded font-label text-label-md ${statusClass(r.status)}">${r.status === 'Pending' ? '[Status Pending]' : r.status + ' [Placeholder]'}</span>
+            </div>
+            <div class="p-6 flex flex-col gap-3">
+              <div>
+                <p class="font-label text-label-md text-secondary uppercase tracking-wider">Room ${r.id} · ${r.category}</p>
+                <h2 class="font-headline text-headline-sm text-on-surface mt-1">Room ${r.id} — ${r.category}</h2>
+              </div>
+              <p class="font-body text-body-sm text-on-surface-variant">Occupancy: ${r.occupancy}</p>
+              <p class="font-body text-body-sm text-on-surface-variant">Facilities: [Confirm per room]</p>
+              <div class="pt-3 border-t border-outline flex items-baseline justify-between">
+                <span class="font-body text-body-sm text-on-surface-variant">Monthly Rent</span>
+                <span class="font-headline text-title-lg text-on-surface tabular-nums">${r.price}</span>
+              </div>
+            </div>
+          </div>
+          <footer class="px-6 pb-6 flex items-center gap-3">
+            <a href="roomdt.html" class="flex-1 inline-flex items-center justify-center px-4 py-2.5 rounded border border-primary bg-surface-card text-primary hover:bg-surface-subtle transition-colors duration-state-change font-label text-label-lg">View Details</a>
+            <a href="https://wa.me/910000000000?text=Enquiry%20for%20Room%20${r.id}" class="flex-1 inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded bg-whatsapp text-on-whatsapp hover:opacity-95 transition-opacity duration-state-change font-label text-label-lg">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+              <span>Enquire</span>
+            </a>
+          </footer>
+        </article>
+      `).join('');
+    }
+
+    typeSel.addEventListener('change', renderRooms);
+    priceSel.addEventListener('change', renderRooms);
+    statusSel.addEventListener('change', renderRooms);
+    document.getElementById('reset-filters').addEventListener('click', () => {
+      typeSel.value = 'all'; priceSel.value = 'all'; statusSel.value = 'all'; renderRooms();
+    });
+    renderRooms();
+
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (menuBtn && mobileMenu) menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+  </script>
+
+
+<script src="assets/app.js"></script></body></html>
